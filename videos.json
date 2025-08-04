@@ -1,0 +1,64 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "title": "癒し動画 1",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/1.mp4",
+      "description": "心を癒す映像"
+    },
+    {
+      "id": 2,
+      "title": "癒し動画 2",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/2.mp4",
+      "description": "リラックス映像"
+    },
+    {
+      "id": 3,
+      "title": "癒し動画 3",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/3.mp4",
+      "description": "安らぎの映像"
+    },
+    {
+      "id": 4,
+      "title": "癒し動画 4",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/4.mp4",
+      "description": "穏やかな映像"
+    },
+    {
+      "id": 5,
+      "title": "癒し動画 5",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/5.mp4",
+      "description": "心地よい映像"
+    },
+    {
+      "id": 6,
+      "title": "癒し動画 6",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/6.mp4",
+      "description": "静寂の映像"
+    },
+    {
+      "id": 7,
+      "title": "癒し動画 7",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/7.mp4",
+      "description": "自然の映像"
+    },
+    {
+      "id": 8,
+      "title": "癒し動画 8",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/8.mp4",
+      "description": "瞑想映像"
+    },
+    {
+      "id": 9,
+      "title": "癒し動画 9",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/9.mp4",
+      "description": "平穏な映像"
+    },
+    {
+      "id": 10,
+      "title": "癒し動画 10",
+      "url": "https://www.sugerpowder.sakura.ne.jp/assets/10.mp4",
+      "description": "安らかな映像"
+    }
+  ]
+}
